@@ -65,7 +65,7 @@ Rangez le fichier et le mot de passe dans votre coffre de mots de passe. Sans eu
 Le dépôt GitHub est lu avec une clé de déploiement. Dans `~/.ssh/config`, l'alias s'appelle `github-dictavocat` :
 
 ```sh
-VPS$ git clone git@github-dictavocat:<compte>/dictavocat.git ~/dictavocat && cd ~/dictavocat
+VPS$ git clone git@github-dictavocat:McAlyster/dictavocat.git ~/dictavocat && cd ~/dictavocat
 ```
 
 ### 1.4 `.env` du VPS
